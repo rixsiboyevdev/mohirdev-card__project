@@ -1,0 +1,30 @@
+body {
+   background-image: linear-gradient(to bottom right,powderblue,purple);
+   background-repeat: no-repeat;
+   min-height:630px;
+   width: 100%;
+   margin:0 auto;
+   font-family: sergio system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.picture__item {
+   border:2px solid black;
+   width: 400px;
+   height: 400px;
+   border:none;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+   border-radius: 10px;
+   background-color: white;
+   margin:100px auto;
+   text-align: center;
+}
+img {
+   width: 200px;
+   height: 200px;
+   border-radius: 50%;
+   border:5px solid blue;
+   margin-top: 20px;
+}
+.card-section {
+   vertical-align: middle;
+   margin-top: 500px;
+}
